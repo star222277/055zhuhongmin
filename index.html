@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            list-style: none;
+            text-decoration: none;
+            font-size: 20px;
+            color: #000;
+            margin: 0;
+            padding: 0;
+        }
+        .chujihezi{
+            width: 700px;
+            height: 500px;
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .chujiliebiao{
+            display: flex;
+            flex-direction: column;
+        }
+        .chujiliebiao>li{
+            position: relative;
+            background-color: #eee;
+            width: 80px;
+            height: 35px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 3px 0;
+            border-radius: 5px;
+        }
+        .yijihezi,.erjihezi,.sanjihezi{
+            position: absolute;
+            top: 0;
+            width: 110px;
+            height: 134px;
+            background-color: #eee;
+            border-radius: 5px;
+            display: none;
+            left: 80px;
+        }
+        .yijiliebiao,.erjiliebiao,.sanjiliebiao{
+            padding: 0px;
+        }
+        .yijiliebiao>li,.erjiliebiao>li,.sanjiliebiao>li{
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            margin: 12px;
+        }
+        .chujiliebiao>li:hover>.yijihezi{
+            display: block;
+        }
+        .chujiliebiao>li:hover>.erjihezi{
+            display: block;
+        }
+        .chujiliebiao>li:hover>.sanjihezi{
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="chujihezi">
+        <ul class="chujiliebiao">
+            <li>
+                <a href="#">娱乐</a>
+                <div class="yijihezi">
+                    <ul class="yijiliebiao">
+                        <li><a href="#">电视</a></li>
+                        <li><a href="#">音乐</a></li>
+                        <li><a href="#">游戏</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <a href="#">科技</a>
+                <div class="erjihezi">
+                    <ul class="erjiliebiao">
+                        <li><a href="#">相机</a></li>
+                        <li><a href="#">手机</a></li>
+                        <li><a href="#">人工智能</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <a href="#">美食</a>
+                <div class="sanjihezi">
+                    <ul class="sanjiliebiao">
+                        <li><a href="#">火锅</a></li>
+                        <li><a href="#">绵阳米粉</a></li>
+                        <li><a href="#">锅盔</a></li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
